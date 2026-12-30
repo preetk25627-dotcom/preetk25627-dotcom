@@ -1,48 +1,67 @@
-<h1 align="center">Hi 👋, I'm Preet Kalra</h1>
-<h3 align="center">B.Tech Computer Science & AI student building backend
-and full-stack applications.
-</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=preetk25627-dotcom&label=Profile%20views&color=0e75b6&style=flat" alt="preetk25627-dotcom" /> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:244450,100:BA7958&height=210&section=header&text=Preet%20Kalra&fontSize=54&fontColor=F7F1E8&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Product%20Builder&descSize=17&descAlignY=59" alt="Preet Kalra — Full-Stack Developer and AI Product Builder"/>
 
-- ## 🚀 Currently Learning
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3200&pause=900&color=BA7958&center=true&vCenter=true&width=620&lines=Building+interactive+web+experiences;Exploring+AI-powered+products;From+3D+scenes+to+backend+APIs)](https://github.com/preet25627-dotcom)
 
-- Node.js
-- Express.js
-- PostgreSQL
-- REST APIs
-- Git & GitHub
-- Data Structures & Algorithms
+![Profile views](https://komarev.com/ghpvc/?username=preet25627-dotcom&style=flat-square&color=BA7958)
 
-- 👯 collaborating on **Open Source**
+</div>
 
-- 📫 How to reach me **preet.k25627@nst.rishihood.edu.in**
-- Contact me -7015885893
+## About me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codeforces.com/profile/https://leetcode.com/u/preett123/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="https://leetcode.com/u/preett123/" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/123401" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="123401" height="30" width="40" /></a>
-</p>
+I'm Preet Kalra, a developer building full-stack web experiences and exploring how AI can make products more useful. I enjoy working across interface design, backend APIs and interactive 3D.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+- 🔭 Building **ROOMVERSE AI**, an interior design platform with an interactive 3D studio.
+- 🧩 Working with React, Next.js, TypeScript, Node.js, Express and PostgreSQL.
+- 🌱 Exploring AI vision, image generation and video processing.
+- 🤝 Open to collaborating on thoughtful web and AI projects.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=preetk25627-dotcom&show_icons=true&locale=en&layout=compact" alt="preetk25627-dotcom" /></p>
+## Tech stack
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=preetk25627-dotcom&show_icons=true&locale=en" alt="preetk25627-dotcom" /></p>
+<div align="center">
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,postgres,prisma,git,github&perline=6" alt="TypeScript, JavaScript, React, Next.js, Three.js, Tailwind, Node.js, Express, PostgreSQL, Prisma, Git and GitHub"/>
+</a>
+<br/>
+<img src="https://img.shields.io/badge/Three.js-101820?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
+</div>
 
-<!--
-**preetk25627-dotcom/preetk25627-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured build · ROOMVERSE AI
 
-Here are some ideas to get you started:
+**Your Space. Reimagined by AI.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+An interior design studio bringing together a procedural 3D room, material controls and a full-stack project workspace.
+
+| Area | Work |
+| --- | --- |
+| 3D experience | React Three Fiber, orbit controls, hotspots and room presets |
+| Product | Responsive landing experience and project dashboard |
+| Backend | Express, Prisma and PostgreSQL |
+| Roadmap | Video uploads, vision analysis and image-based redesign |
+
+<details>
+<summary>Explore the 3D studio</summary>
+
+The template room supports camera orbit and zoom, material and lighting adjustments, and presets including Modern Minimalist, Scandinavian and Japandi.
+
+The scene is a configurable template. Video-based room reconstruction is outside its current scope.
+
+</details>
+
+## GitHub activity
+
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=preet25627-dotcom&show_icons=true&theme=transparent&hide_border=true&title_color=BA7958&icon_color=BA7958" alt="GitHub statistics"/>
+<img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=preet25627-dotcom&layout=compact&theme=transparent&hide_border=true&title_color=BA7958" alt="Most used repository languages"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=preet25627-dotcom&theme=transparent&hide_border=true&ring=BA7958&fire=BA7958&currStreakLabel=BA7958" alt="Contribution streak"/>
+</div>
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=white)](https://github.com/preet25627-dotcom)
+
+<div align="center">
+<sub>Building, learning and shipping.</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:244450,100:BA7958&height=100&section=footer" alt=""/>
+</div>
