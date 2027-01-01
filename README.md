@@ -18,7 +18,6 @@
 
 I'm **Preet Kalra**, a developer building full-stack web experiences and exploring AI-powered products.
 
-- 🔭 Building **ROOMVERSE AI**, an interior design platform with an interactive 3D studio.
 - 🛠️ Working with React, Next.js, TypeScript, Node.js and PostgreSQL.
 - 🌱 Exploring AI vision, image generation and video processing.
 - 🤝 Open to internships and collaboration on web and AI projects.
